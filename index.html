@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>KDraw – Interactive Whiteboard &amp; Precision Geometry Studio</title>
+    <meta
+      name="description"
+      content="KDraw is a precision interactive digital whiteboard and geometry studio for classrooms, students, and presenters featuring virtual acrylic instruments, smart shapes, 3D extrusion, and live document camera."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="KDraw" />
+    <meta property="og:title" content="KDraw – Interactive Whiteboard &amp; Precision Geometry Studio" />
+    <meta
+      property="og:description"
+      content="Teach and explore geometry with KDraw: translucent acrylic rulers, compasses, protractors, smart shape recognition, 2D-to-3D extrusion, and multi-page slides."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="KDraw – Interactive Whiteboard &amp; Precision Geometry Studio" />
+    <meta
+      name="twitter:description"
+      content="Interactive digital whiteboard and precision geometry studio with translucent acrylic instruments, 2D-to-3D extrusion, and document camera."
+    />
+
+    <!-- PWA & Mobile Safari Metadata -->
+    <meta name="theme-color" content="#0F1115" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="KDraw" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Studio Typography: Outfit + DM Sans + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "KDraw",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "All",
+        "description": "Interactive digital whiteboard and precision geometry studio with virtual acrylic instruments, smart shapes, 2D-to-3D extrusion, and document camera.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-[#0F1115] text-slate-100 antialiased selection:bg-[#D4AF37]/30 selection:text-amber-100 overflow-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

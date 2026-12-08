@@ -1,0 +1,6 @@
+{
+  "name": "KDraw",
+  "description": "KDraw — Interactive digital whiteboard and precision geometry studio for classrooms, students, and presenters.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
